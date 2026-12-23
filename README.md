@@ -2,7 +2,7 @@
 
 A simple, elegant, and responsive presentation template using HTML, CSS, and JavaScript. Perfect for lightweight web-based slideshows.
 
-**Live Demo**: [https://kostassliazas.github.io/presentation-template.github.io/](https://kostassliazas.github.io/presentation-template.github.io/)
+**Live Demo**: [https://kostassliazas.github.io/presentation-template/](https://kostassliazas.github.io/presentation-template/)
 
 ## Features
 
